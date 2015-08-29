@@ -2,6 +2,7 @@
 ![GODICON](http://kecaknoah.kb10uy.org/godicon.png)
 ![GODICON](http://kecaknoah.kb10uy.org/godicon.png)
 ![GODICON](http://kecaknoah.kb10uy.org/godicon.png)
+![GODICON](http://kecaknoah.kb10uy.org/godicon.png)
 #Kecaknoah Wiki
 **Version 1.5.1**での情報です。
 
