@@ -1,4 +1,5 @@
 #Kecaknoah Wiki
+![GODICON](http://kecaknoah.kb10uy.org/godicon.png)
 **Version 1.5.1**での情報です。
 
 ##文法
