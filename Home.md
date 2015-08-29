@@ -1,3 +1,13 @@
-![Kecaknoah Logo](logo.png)
 #Kecaknoah Wiki
-[[標準ライブラリのガイドライン|stdlib/Guideline]]
+**Version 1.5.1**での情報です。
+
+##文法
+* [[拡張BNF記法によるKecaknoah構文|Syntax_EBNF]]
+* [[クラス|Syntax_Class]]
+* [[メソッド|Syntax_Method]]
+* [[制御構造|Syntax_Structure]]
+* [[式|Syntax_Expression]]
+
+##標準ライブラリ
+
+##連携
