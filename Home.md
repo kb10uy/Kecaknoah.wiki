@@ -5,6 +5,7 @@
 * [[拡張BNF記法によるKecaknoah構文|Syntax_EBNF]]
 * [[クラス|Syntax_Class]]
 * [[メソッド|Syntax_Method]]
+* [[宣言|Syntax_Declare]]
 * [[制御構造|Syntax_Structure]]
 * [[式|Syntax_Expression]]
 
