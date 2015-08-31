@@ -1,5 +1,13 @@
 # 宣言
 
+## use宣言
+```
+use "import hoge.kc" # hoge.kcも読み込む
+```
+様々な命令をKecaknoah実行モジュールにします。現状対応しているのはimportのみです。  
+useはトップレベルならばどこにでも書けます。
+* "import filename"でそのファイルを検索してコンパイルし、現在のモジュールに追加できます。
+
 ## local宣言
 ```
 local hoge, huga = "なんか適当な値"
